@@ -1,0 +1,5 @@
+com.example.catchthekitty.test.app-core-1.7.0-0 C:\Users\irmak\.gradle\caches\8.11.1\transforms\efa91779a5f13c25d327876d7b7ef643\transformed\core-1.7.0\res
+com.example.catchthekitty.test.app-androidTest-1 C:\Users\irmak\AndroidStudioProjects\CatchTheKitty\app\build\generated\res\resValues\androidTest\debug
+com.example.catchthekitty.test.app-mergeDebugAndroidTestResources-2 C:\Users\irmak\AndroidStudioProjects\CatchTheKitty\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.catchthekitty.test.app-mergeDebugAndroidTestResources-3 C:\Users\irmak\AndroidStudioProjects\CatchTheKitty\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.catchthekitty.test.app-debugAndroidTest-4 C:\Users\irmak\AndroidStudioProjects\CatchTheKitty\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
